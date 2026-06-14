@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Qur'an Chat",
+    "slug": "quran-chat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/quran_chat_logo_1.png",
+    "scheme": "quranchat",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#121417",
+        "foregroundImage": "./assets/quran_chat_logo_1.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/quran_chat_logo_1.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/quran_chat_splash.png",
+          "resizeMode": "cover",
+          "backgroundColor": "#121417"
+        }
+      ],
+      "expo-audio"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
